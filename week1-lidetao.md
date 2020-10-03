@@ -1,4 +1,4 @@
-云平台
+# 云平台
 
 Cloud Computing Platform
 
@@ -14,7 +14,7 @@ Cloud Computing Platform
 
 
 
-docker
+# docker
 
 容器：和宿主机共享硬件资源及操作系统，可实现资源**动态分配**，在用户空间以分离的进程运行
 
@@ -44,7 +44,7 @@ Dockerfile：自动构建docker image的配置文件，命令格式：INSTRUCTIO
 
 
 
-Kubernetes
+# Kubernetes
 
 k8s
 
@@ -102,7 +102,7 @@ kubeadm
 
 
 
-知识图谱
+# 知识图谱
 
 知识图谱使用图来表示数据，并用某种方式显式地表示知识。
 
@@ -118,7 +118,7 @@ kubeadm
 
 
 
-本体
+# 本体
 
 对特定领域之中某套概念及其相互之间关系的正式且详细的形式化表达，包括：
 
