@@ -1,10 +1,10 @@
 ## week1
  
-* [Common Learning Objectives](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [lidetao](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [test](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [Seperate Learning Objectives](http://onevcat.github.io/Kingfisher/)
-    * [lidetao](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide) 
+* [Common Learning Objectives](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week1-lidetao)
+    * [lidetao](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week1-lidetao)
+    * [test](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week1-lidetao)
+* [Seperate Learning Objectives](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week1-lidetao)
+    * [lidetao](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week1-lidetao) 
 
 ## Migration Guide
  
