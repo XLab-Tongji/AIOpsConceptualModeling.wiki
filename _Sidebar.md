@@ -1,10 +1,11 @@
-## Getting Started
+## week1
  
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
- 
+* [Common Learning Objectives](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+    * [lidetao](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [test](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+* [Seperate Learning Objectives](http://onevcat.github.io/Kingfisher/)
+    * [lidetao](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide) 
+
 ## Migration Guide
  
 * [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
