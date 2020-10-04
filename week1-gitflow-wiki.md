@@ -39,5 +39,4 @@ Hotfix 分支是用来做线上的紧急 bug 修复的分支,建议命名为  ho
 
 参考资料
 
-https://blog.csdn.net/qq_32452623/article/details/78905181?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-2.channel_param&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-2.channel_param
-
+https://nvie.com/posts/a-successful-git-branching-model/
