@@ -2,7 +2,6 @@
  
 * [Common Learning Objectives](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week1-objectives)
     * [lidetao](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week1-lidetao)
-    * [test](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week1-lidetao)
     * [WuYue](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week1-WuYue-common)
     * [LiTianyi](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/Week1-LiTianyi-Common)
     * [xiejintao](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week1-XieJintao-Common)
