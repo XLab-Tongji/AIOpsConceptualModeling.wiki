@@ -10,3 +10,6 @@
     * [LiTianyi](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/Week1-LiTianyi-Cassandra)
     * [WuYue](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week1-WuYue-SIP)
     * [xiejintao](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week1-XieJintao-Kafka)
+## week2
+* [Separate Learning Objectives](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week2-objectives)
+    * [lidetao](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week2-lidetao) 
