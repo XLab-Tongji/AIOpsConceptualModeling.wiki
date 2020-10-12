@@ -13,3 +13,4 @@
 ## week2
 * [Separate Learning Objectives](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week2-objectives)
     * [lidetao](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week2-lidetao) 
+    * [xiejintao](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week2-XieJintao) 
