@@ -15,3 +15,4 @@
     * [lidetao](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week2-lidetao) 
     * [xiejintao](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week2-XieJintao) 
     * [LiTianyi](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week2-LiTianyi)
+    * [WuYue](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week2-WuYue)
