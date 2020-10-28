@@ -24,3 +24,5 @@
 ## week4
 * [Common Learning Objectives](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week4-objectives)
     * [xiejintao](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week5-XieJintao)
+## week5
+* [Common Learning Objectives](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week5-objectives)
