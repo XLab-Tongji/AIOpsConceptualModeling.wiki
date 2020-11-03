@@ -27,3 +27,4 @@
 ## week5
 * [Common Learning Objectives](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week5-objectives)
     * [LiTianyi](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week5-LiTianyi)
+    * [WuYue](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week5-WuYue)
