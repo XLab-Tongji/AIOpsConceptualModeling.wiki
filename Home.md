@@ -5,4 +5,5 @@ This is a weekly learning summary for 2020 fall lab project AIOpsConceptualModel
 * [week3 10.13-10.20](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week3-objectives)
 * [week4 10.20-10.27](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week4-objectives)
 * [week5 10.27-11.3](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week5-objectives)
+* [week6 11.3-11.10](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week6-objectives)
 
