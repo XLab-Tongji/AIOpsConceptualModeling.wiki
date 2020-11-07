@@ -30,3 +30,4 @@
     * [WuYue](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week5-WuYue)
 ## week6
 * [Learning Objectives](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week6-objectives)
+    * [LiTianyi](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week6-LiTianyi)
