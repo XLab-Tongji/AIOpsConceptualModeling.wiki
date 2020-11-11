@@ -32,3 +32,5 @@
 * [Learning Objectives](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week6-objectives)
     * [Jaeger](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week6-LiTianyi)
     * [Prometheus](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/Prometheus)
+## week7
+* [Learning Objectives](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week7-objectives)
