@@ -36,3 +36,4 @@
 * [Learning Objectives](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week7-objectives)
 ## week8
 * [Learning Objectives](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week8-objectives)
+    * [Prometheus](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/Prometheus-Data-Extraction)
