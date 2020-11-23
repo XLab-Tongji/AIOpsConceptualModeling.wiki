@@ -8,9 +8,10 @@
 * kiali是一个Istio的可视化工具，它提供了服务拓补图、全链路跟踪、指标遥测、配置校验、健康检查等功能。Kiali与Istio的主程序都会在namespace=istio-system中出现
 ### 参考文档：[阿里云k8s](https://developer.aliyun.com/article/672675)
 ## docker的安装
-* 下载参考文档中提供的Docker for windows安装包，即Dockerhub中的Docker Desktop for Windows，默认安装即可
-### [win家庭版安装docker遇到问题解决方法](https://www.cnblogs.com/samwu/p/10360943.html)
+* 下载参考文档中提供的Docker for windows安装包，即Dockerhub中的Docker Desktop for Windows，默认安装即可  
+[docker地址](https://hub.docker.com/search?offering=community&q=&type=edition&operating_system=windows)
 * 启动docker前需要安装适用于 Linux 的 Windows 子系统，具体步骤参考[微软官方文档](https://docs.microsoft.com/zh-cn/windows/wsl/install-win10)
+### [win家庭版安装docker遇到问题解决方法](https://www.cnblogs.com/samwu/p/10360943.html)
 ## k8s的安装
 * 由于Kubernetes大量的容器镜像在 gcr.io，无法在国内保证稳定的访问，本文采用阿里云镜像下载 
 * github下载：git clone https://github.com/AliyunContainerService/k8s-for-docker-desktop 
