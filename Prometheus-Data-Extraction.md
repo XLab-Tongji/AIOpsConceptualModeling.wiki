@@ -1,3 +1,78 @@
-## Istio kiali 可视化
-提供了服务拓补图、全链路跟踪、指标遥测、配置校验、健康检查等功能。
-* kiali是一个Istio的可视化工具，如果Istio安装过程中指定安装profile=demo的话将会自动安装kiali，它提供了服务拓补图、全链路跟踪、指标遥测、配置校验、健康检查等功能。Kiali与Istio的主程序都会在namespace=istio-system中出现。
+## 本wiki主要内容
+* docker的安装
+* win系统下k8s的安装
+* Istio及其组件的安装
+* Istio的使用及数据提取
+## 背景
+* Istio是基于k8s的一种工具，本文总结了基于windows系统从零开始搭建该工具所需环境的方法
+* kiali是一个Istio的可视化工具，它提供了服务拓补图、全链路跟踪、指标遥测、配置校验、健康检查等功能。Kiali与Istio的主程序都会在namespace=istio-system中出现
+### 参考文档：[阿里云k8s](https://developer.aliyun.com/article/672675)
+## docker的安装
+* 下载参考文档中提供的Docker for windows安装包，即Dockerhub中的Docker Desktop for Windows，默认安装即可
+### [win家庭版安装docker遇到问题解决方法](https://www.cnblogs.com/samwu/p/10360943.html)
+* 启动docker前需要安装适用于 Linux 的 Windows 子系统，具体步骤参考[微软官方文档](https://docs.microsoft.com/zh-cn/windows/wsl/install-win10)
+## k8s的安装
+* 由于Kubernetes大量的容器镜像在 gcr.io，无法在国内保证稳定的访问，本文采用阿里云镜像下载 
+* github下载：git clone https://github.com/AliyunContainerService/k8s-for-docker-desktop 
+* 开启Docker，在设置-Docker Engine下的registry mirrors中添加：https://registry.docker-cn.com
+* 使用powershell管理员模式进入本地git仓库目录下  
+ .\load_images.ps1  
+运行该脚本下载镜像，启动k8s
+### k8s一直处于starting状态下的解决方法
+* 检查镜像是否下载完整  
+在cmd中docker images检查已有镜像，应有：  
+REPOSITORY                                                       TAG                                              IMAGE ID            CREATED             SIZE  
+docker/desktop-kubernetes                                        kubernetes-v1.18.8-cni-v0.8.5-critools-v1.17.0   e777077bd5d8        5 weeks ago         292MB  
+k8s.gcr.io/kube-proxy                                            v1.18.8                                          0fb7201f92d0        6 weeks ago         117MB  
+k8s.gcr.io/kube-apiserver                                        v1.18.8                                          92d040a0dca7        6 weeks ago         173MB  
+k8s.gcr.io/kube-controller-manager                               v1.18.8                                          6a979351fe5e        6 weeks ago         162MB  
+k8s.gcr.io/kube-scheduler                                        v1.18.8                                          6f7135fb47e0        6 weeks ago         95.3MB  
+docker/desktop-storage-provisioner                               v1.1                                             e704287ce753        6 months ago        41.8MB  
+docker/desktop-vpnkit-controller                                 v1.0                                             79da37e5a3aa        7 months ago        36.6MB  
+k8s.gcr.io/pause                                                 3.2                                              80d28bedfe5d        7 months ago        683kB  
+k8s.gcr.io/coredns                                               1.6.7                                            67da37a9a360        8 months ago        43.8MB  
+k8s.gcr.io/etcd                                                  3.4.3-0                                          303ce5db0e90        11 months ago       288MB  
+quay.io/kubernetes-ingress-controller/nginx-ingress-controller   0.26.1                                           29024c9c6e70        12 months ago       483MB  
+* 如果不完整请手动pull镜像（docker pull）
+## k8s的配置
+* 切换Kubernetes运行上下文至 docker-desktop  
+shell命令  
+kubectl config use-context docker-desktop
+* 验证 Kubernetes 集群状态  
+shell命令  
+kubectl cluster-info  
+kubectl get nodes
+* 部署 Kubernetes dashboard  
+**默认shell命令在git仓库目录下执行**  
+shell命令  
+kubectl create -f kubernetes-dashboard.yaml
+* 检查 kubernetes-dashboard 应用状态  
+shell命令  
+kubectl get pod -n kubernetes-dashboard
+* 开启 API Server 访问代理  
+shell命令 
+kubectl proxy
+* 通过如下 URL 访问 Kubernetes dashboard  
+http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/
+* 登录dashboard  
+### 通过令牌登录  
+* shell生成token：  
+$TOKEN=((kubectl -n kube-system describe secret default | Select-String "token:") -split " +")[1]
+kubectl config set-credentials docker-for-desktop --token="${TOKEN}"
+echo $TOKEN  
+将生成的token复制到令牌  
+**令牌expire的时间较短，届时需重新生成**
+## Istio的安装
+* 阿里云上给出的使用helm安装，但由于当前helm已停止更新，最新的Istio不支持helm，建议使用istioctl安装  
+[Istio下载地址](https://github.com/istio/istio/releases)  
+在bin目录下cmd运行 istioctl manifest apply --set profile=demo  
+demo默认安装Kiali  
+### Addons encountered an error解决方法
+* 检查Istio状态  
+cmd命令  
+kubectl get pods -n istio-system  
+该命令会显示组件安装状态  
+* 多运行几次istioctl manifest apply --set profile=demo命令，每次运行超时（5m）时检查Istio状态，直到所有pod显示running即可  
+即使安装成功仍旧会显示超时，非强迫症患者可不用在意  
+## Kiali的使用
+
