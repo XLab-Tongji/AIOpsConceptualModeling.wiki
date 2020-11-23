@@ -2,7 +2,7 @@
 EFK是一套分布式FK是一套分布式日志服务解决方案,由各个组件构成。EFK分别是指:elasticsearch、filebeat、kibana。不过在真实的生产环境中,搭建日志服务可能还需要logstash来进行规制解析,使用kafka进行削峰填谷作为缓冲。
 # 整体框架及各组件介绍：
 ## 整体框架图：
-https://segmentfault.com/img/bVbodSC?w=1532&h=752/view
+https://image-static.segmentfault.com/991/877/991877838-5c626f2e496bc_articlex
 ## 各组件简介：
 ### Elasticsearch
 Elasticsearch是一个实时的、分布式的可扩展的搜索引擎，允许进行全文、结构化搜索，它通常用于索引和搜索大量日志数据，也可用于搜索许多不同类型的文档。
