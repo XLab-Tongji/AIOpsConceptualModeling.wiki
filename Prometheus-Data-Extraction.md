@@ -77,4 +77,11 @@ kubectl get pods -n istio-system
 * 多运行几次istioctl manifest apply --set profile=demo命令，每次运行超时（5m）时检查Istio状态，直到所有pod显示running即可  
 即使安装成功仍旧会显示超时，非强迫症患者可不用在意  
 ## Kiali的使用
+* 到 istio 目录下运行： 自动注入 sidecar，部署 bookinfo  
+kubectl label namespace default istio-injection=enabled  
+kubectl apply -f samples/bookinfo/platform/kube/bookinfo.yaml  
+* 查看pod状态  
+kubectl get svc,pod
+* 在 istio bin 目录下运行 .\istioctl dashboard kiali 默认用户名密码均为admin
+## prometheus查询语言
 
