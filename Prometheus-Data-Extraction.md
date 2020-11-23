@@ -1,10 +1,11 @@
+### Date 11.22.2020
 ## 本wiki主要内容
 * docker的安装
 * win系统下k8s的安装
 * Istio及其组件的安装
 * Istio的使用及数据提取
 ## 背景
-* Istio是基于k8s的一种工具，本文总结了基于windows系统从零开始搭建该工具所需环境的方法
+* Istio是基于k8s的一种工具，因为网络上多数博客包含较多问题且不全面，本文总结了基于windows系统从零开始搭建该工具所需环境的方法
 * kiali是一个Istio的可视化工具，它提供了服务拓补图、全链路跟踪、指标遥测、配置校验、健康检查等功能。Kiali与Istio的主程序都会在namespace=istio-system中出现
 ### 参考文档：[阿里云k8s](https://developer.aliyun.com/article/672675)
 ## docker的安装
