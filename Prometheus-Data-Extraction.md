@@ -94,3 +94,7 @@ kubectl get svc,pod
 ## Prometheus查询语言PromQL
 * [参考文档](https://www.jianshu.com/p/3bdc4cfa08da)
 
+在Grafana中使用query可以查看可视化的数据。
+Grafana查询调用prometheus的http api，使用 `GET /api/v1/query` 可以查询PromQL表达式在指定时间点下的计算结果，使用`GET /api/v1/query_range`可以查询PromQL表达式在一段时间内的数据。Grafana默认调用query_range api,可以通过开启instant切换为瞬时数据api。
+
+
