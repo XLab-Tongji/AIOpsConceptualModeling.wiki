@@ -95,6 +95,25 @@ kubectl get svc,pod
 * [参考文档](https://www.jianshu.com/p/3bdc4cfa08da)
 
 在Grafana中使用query可以查看可视化的数据。
+
 Grafana查询调用prometheus的http api，使用 `GET /api/v1/query` 可以查询PromQL表达式在指定时间点下的计算结果，使用`GET /api/v1/query_range`可以查询PromQL表达式在一段时间内的数据。Grafana默认调用query_range api,可以通过开启instant切换为瞬时数据api。
 
+### Query语法
+
+* 瞬时向量查询
+
+形式上所有metrics通过如下格式标示：`<metric name>{<label name>=<label value>, ...}`
+metric name反映被监控样本的含义，如`http_request_total`表示当前系统接收到的HTTP请求总量；label反映样本的特征维度，可以用它对数据进行过滤聚合等操作。
+
+label过滤支持完全匹配和正则表达式匹配。
+
+* 时间范围查询
+
+使用区间向量表达式可以查询过去一段时间范围内的样本数据。通过时间范围选择器`[]`进行选择。
+
+支持多种时间单位。
+
+* 时间位移
+
+和前两种区别在于可以改变时间基准，如查询5分钟前的最新数据或昨天的所有数据。位移操作的关键字是offset。
 
