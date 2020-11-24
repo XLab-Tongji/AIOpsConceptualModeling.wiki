@@ -131,17 +131,18 @@ label过滤支持完全匹配和正则表达式匹配。
 ![](https://github.com/mooneater0/Test/blob/master/screenshots/sum.jpg)
 
 * 内置函数
-instant-vector abs(instant-vector)：绝对值
-instant-vector sqrt(instant-vector))：平方根
-instant-vector exp(instant-vector )：指数计算
-instant-vector ln(instant-vector )：自然对数
-instant-vector ceil(instant-vector )：向上取整
-instant-vector floor(instant-vector )：向下取整
-instant-vector round(instant-vector )：四舍五入取整
-instant-vector delta(range-vector)：计算区间向量里最大最小的差值
-instant-vector increase(range-vector)：计算区间向量里最后一个值和第一个值的差值
-instant-vector rate(range-vector)：计算区间向量里的平均增长率
-avg_over_time(range-vector)：指定间隔内所有点的平均值
-min_over_time(range-vector)：指定间隔中所有点的最小值
-max_over_time(range-vector)：指定间隔内所有点的最大值
-sum_over_time(range-vector)：指定时间间隔内所有值的总和
+
+  * instant-vector abs(instant-vector)：绝对值
+  * instant-vector sqrt(instant-vector))：平方根
+  * instant-vector exp(instant-vector )：指数计算
+  * instant-vector ln(instant-vector )：自然对数
+  * instant-vector ceil(instant-vector )：向上取整
+  * instant-vector floor(instant-vector )：向下取整
+  * instant-vector round(instant-vector )：四舍五入取整
+  * instant-vector delta(range-vector)：计算区间向量里最大最小的差值
+  * instant-vector increase(range-vector)：计算区间向量里最后一个值和第一个值的差值
+  * instant-vector rate(range-vector)：计算区间向量里的平均增长率
+  * avg_over_time(range-vector)：指定间隔内所有点的平均值
+  * min_over_time(range-vector)：指定间隔中所有点的最小值
+  * max_over_time(range-vector)：指定间隔内所有点的最大值
+  * sum_over_time(range-vector)：指定时间间隔内所有值的总和
