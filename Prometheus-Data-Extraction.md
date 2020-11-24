@@ -104,7 +104,7 @@ Grafana查询调用prometheus的http api，使用 `GET /api/v1/query` 可以查�
 
 形式上所有metrics通过如下格式标示：`<metric name>{<label name>=<label value>, ...}`
 metric name反映被监控样本的含义，如`http_request_total`表示当前系统接收到的HTTP请求总量；label反映样本的特征维度，可以用它对数据进行过滤聚合等操作。
-
+![查询所有get http请求](https://github.com/mooneater0/Test/blob/master/1.jpg)
 label过滤支持完全匹配和正则表达式匹配。
 
 * 时间范围查询
