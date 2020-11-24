@@ -120,3 +120,28 @@ label过滤支持完全匹配和正则表达式匹配。
 
 和前两种区别在于可以改变时间基准，如查询5分钟前的最新数据或昨天的所有数据。位移操作的关键字是offset。
 ![](https://github.com/mooneater0/Test/blob/master/4.jpg)查询前一个小时的get http请求
+
+* 操作符
+
+使用多种操作符可以对时间序列进行二次加工，包括数学运算符，逻辑运算符，布尔运算符等。
+![](https://github.com/mooneater0/Test/blob/master/screenshots/bool.jpg)
+* 聚合函数
+
+用于将多条时间序列处理形成一条新的时间序列.如`sum(http_requests_total)`，会将所有时间序列的值相加后形成一条新的时间序列作为结果。
+![](https://github.com/mooneater0/Test/blob/master/screenshots/sum.jpg)
+
+* 内置函数
+instant-vector abs(instant-vector)：绝对值
+instant-vector sqrt(instant-vector))：平方根
+instant-vector exp(instant-vector )：指数计算
+instant-vector ln(instant-vector )：自然对数
+instant-vector ceil(instant-vector )：向上取整
+instant-vector floor(instant-vector )：向下取整
+instant-vector round(instant-vector )：四舍五入取整
+instant-vector delta(range-vector)：计算区间向量里最大最小的差值
+instant-vector increase(range-vector)：计算区间向量里最后一个值和第一个值的差值
+instant-vector rate(range-vector)：计算区间向量里的平均增长率
+avg_over_time(range-vector)：指定间隔内所有点的平均值
+min_over_time(range-vector)：指定间隔中所有点的最小值
+max_over_time(range-vector)：指定间隔内所有点的最大值
+sum_over_time(range-vector)：指定时间间隔内所有值的总和
