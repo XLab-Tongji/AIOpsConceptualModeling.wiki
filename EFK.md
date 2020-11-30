@@ -3,7 +3,7 @@ EFK由ElasticSearch、Fluentd和Kiabana三个开源工具组成。其中Elastics
 # 整体框架及各组件介绍：
 ## 整体框架图：
 https://upload-images.jianshu.io/upload_images/7982144-f32d3f8ef05eca8c.png?imageMogr2/auto-orient/strip|imageView2/2/w/1200
-## ELK架构：
+## EFK架构：
 ### 各组件简介：
 * Elasticsearch：Elasticsearch是一个实时的、分布式的可扩展的搜索引擎，允许进行全文、结构化搜索，它通常用于索引和搜索大量日志数据，也可用于搜索许多不同类型的文档。
 * Fluentd：Fluentd是一个开源的数据收集器，专为处理数据流设计，使用JSON作为数据格式。它采用了插件式的架构，具有高可扩展性高可用性，同时还实现了高可靠的信息转发。
