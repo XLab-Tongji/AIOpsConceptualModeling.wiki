@@ -9,4 +9,5 @@ This is a weekly learning summary for 2020 fall lab project AIOpsConceptualModel
 * [week7 11.10-11.17](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week7-objectives)
 * [week8 11.17-11.24](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week8-objectives)
 * [week9 11.24-11.30](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/week9-objectives)
+* [12.19 opentelemetry + prometheus](https://github.com/XLab-Tongji/AIOpsConceptualModeling/wiki/openprom)
 
